@@ -23,7 +23,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		124BF15ADBDFB2F8676869C1 /* Press and Page.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "Press and Page.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		124BF15ADBDFB2F8676869C1 /* Vero Luma.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "Vero Luma.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		15BF338D341EE6B478ABA902 /* Icons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Icons.swift; sourceTree = "<group>"; };
 		5ED29362C1086AFE05A1C942 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		6F1A467F32AB22BEA94E366E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -44,12 +44,12 @@
 		8DF50E78E9B688CFBEBEE74C = {
 			isa = PBXGroup;
 			children = (
-				97B747D3C8977C7EF3CA6678 /* Press and Page */,
+				97B747D3C8977C7EF3CA6678 /* Vero Luma */,
 				BB97C28713C1AC5A5BC27B2B /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		97B747D3C8977C7EF3CA6678 /* Press and Page */ = {
+		97B747D3C8977C7EF3CA6678 /* Vero Luma */ = {
 			isa = PBXGroup;
 			children = (
 				726BCD90EF3F1C93BAC385A8 /* App.swift */,
@@ -67,13 +67,13 @@
 				D941FAB81AAB34C3B99D799B /* Theme.swift */,
 				E817DD0C8E8DD49C510BDD7F /* WebPanel.swift */,
 			);
-			path = "Press and Page";
+			path = "Vero Luma";
 			sourceTree = "<group>";
 		};
 		BB97C28713C1AC5A5BC27B2B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				124BF15ADBDFB2F8676869C1 /* Press and Page.app */,
+				124BF15ADBDFB2F8676869C1 /* Vero Luma.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -81,9 +81,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		44A8968FC78BF26F42BEE50C /* Press and Page */ = {
+		44A8968FC78BF26F42BEE50C /* Vero Luma */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1D311CF2EB598FAFD98B1DFB /* Build configuration list for PBXNativeTarget "Press and Page" */;
+			buildConfigurationList = 1D311CF2EB598FAFD98B1DFB /* Build configuration list for PBXNativeTarget "Vero Luma" */;
 			buildPhases = (
 				319CAE2F7C404035D1DDADB3 /* Sources */,
 				51CE16EF3591F33753562961 /* Resources */,
@@ -92,11 +92,11 @@
 			);
 			dependencies = (
 			);
-			name = "Press and Page";
+			name = "Vero Luma";
 			packageProductDependencies = (
 			);
-			productName = "Press and Page";
-			productReference = 124BF15ADBDFB2F8676869C1 /* Press and Page.app */;
+			productName = "Vero Luma";
+			productReference = 124BF15ADBDFB2F8676869C1 /* Vero Luma.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -114,7 +114,7 @@
 					};
 				};
 			};
-			buildConfigurationList = AFD84D14DDB0CCA45D1A127A /* Build configuration list for PBXProject "Press and Page" */;
+			buildConfigurationList = AFD84D14DDB0CCA45D1A127A /* Build configuration list for PBXProject "Vero Luma" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -128,7 +128,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				44A8968FC78BF26F42BEE50C /* Press and Page */,
+				44A8968FC78BF26F42BEE50C /* Vero Luma */,
 			);
 		};
 /* End PBXProject section */
@@ -319,17 +319,20 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Press and Page/Info.plist";
+				INFOPLIST_FILE = "Vero Luma/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.pressandpage.app;
-				PRODUCT_NAME = "Press and Page";
+				PRODUCT_BUNDLE_IDENTIFIER = com.veroluma.app;
+				PRODUCT_NAME = "Vero Luma";
 				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -340,24 +343,27 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Press and Page/Info.plist";
+				INFOPLIST_FILE = "Vero Luma/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.pressandpage.app;
-				PRODUCT_NAME = "Press and Page";
+				PRODUCT_BUNDLE_IDENTIFIER = com.veroluma.app;
+				PRODUCT_NAME = "Vero Luma";
 				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1D311CF2EB598FAFD98B1DFB /* Build configuration list for PBXNativeTarget "Press and Page" */ = {
+		1D311CF2EB598FAFD98B1DFB /* Build configuration list for PBXNativeTarget "Vero Luma" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				DB8EE9D83D9B9E31CAAE1278 /* Debug */,
@@ -366,7 +372,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AFD84D14DDB0CCA45D1A127A /* Build configuration list for PBXProject "Press and Page" */ = {
+		AFD84D14DDB0CCA45D1A127A /* Build configuration list for PBXProject "Vero Luma" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				65556435AE26FAF3E89888A2 /* Debug */,

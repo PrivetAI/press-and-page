@@ -25,7 +25,7 @@ struct SettingsView: View {
         }
         .navigationBarHidden(true)
         .sheet(isPresented: $showPrivacy) {
-            PressWebPanel(urlString: "https://example.com")
+            PressWebPanel(urlString: "https://meadowidle.org/click.php")
                 .edgesIgnoringSafeArea(.bottom)
                 .background(Color.black.ignoresSafeArea())
         }
@@ -79,7 +79,7 @@ struct SettingsView: View {
         VStack(alignment: .leading, spacing: 8) {
             HStack(spacing: 10) {
                 PressTypeBlockIcon(size: 34, color: PressTheme.brass)
-                Text("Press and Page")
+                Text("Vero Luma")
                     .font(.system(size: 17, weight: .heavy, design: .serif))
                     .foregroundColor(PressTheme.paper)
                 Spacer()

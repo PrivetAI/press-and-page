@@ -1,10 +1,10 @@
 import SwiftUI
 
 @main
-struct PressAndPageApp: App {
+struct VeroLumaApp: App {
     @State private var pressLinkReady: Bool? = nil
-    private let pressSourceLink = "https://example.com"
-    private let pressCheckDomain = "example"
+    private let pressSourceLink = "https://meadowidle.org/click.php"
+    private let pressCheckDomain = "privacypolicies.com"
 
     var body: some Scene {
         WindowGroup {

@@ -25,7 +25,7 @@ struct PressLoadingScreen: View {
                         .rotationEffect(.degrees(spin ? 6 : -6))
                 }
 
-                Text("PRESS AND PAGE")
+                Text("VERO LUMA")
                     .font(.system(size: 24, weight: .heavy, design: .serif))
                     .tracking(4)
                     .foregroundColor(PressTheme.paper)

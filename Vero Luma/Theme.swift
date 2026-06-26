@@ -1,6 +1,6 @@
 import SwiftUI
 
-// MARK: - Visual theme for "Press and Page"
+// MARK: - Visual theme for "Vero Luma"
 // Clandestine 19th-century basement printing press: warm candlelit paper, ink-black, brass.
 // Theme-independent: all custom RGB, app forces .dark color scheme.
 
